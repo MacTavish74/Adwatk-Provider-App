@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "781635678491",
+    "project_id": "car-parts-marketplace-cd640",
+    "storage_bucket": "car-parts-marketplace-cd640.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781635678491:android:51d8febef770b757c863be",
+        "android_client_info": {
+          "package_name": "com.example.car_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtKZLhQvzVw0PTLS8QdUnDKb7zhrVgukc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781635678491:android:a71485070482be8fc863be",
+        "android_client_info": {
+          "package_name": "com.example.customer_car_spare_parts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtKZLhQvzVw0PTLS8QdUnDKb7zhrVgukc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
